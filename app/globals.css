@@ -4,6 +4,34 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+    --color-brand-link: hsl(var(--brand-link));
+  --color-brand-default: hsl(var(--brand-default));
+  --color-brand-600: hsl(var(--brand-600));
+  --color-brand-500: hsl(var(--brand-500));
+  --color-brand-400: hsl(var(--brand-400));
+  --color-brand-300: hsl(var(--brand-300));
+  --color-brand-200: hsl(var(--brand-200));
+
+  --color-warning-default: hsl(var(--warning-default));
+  --color-warning-500: hsl(var(--warning-500));
+
+  --color-destructive-default: hsl(var(--destructive-default));
+
+  --color-background-default: hsl(var(--background-default));
+  --color-background-surface-100: hsl(var(--background-surface-100));
+  --color-background-surface-200: hsl(var(--background-surface-200));
+  --color-background-surface-300: hsl(var(--background-surface-300));
+  --color-background-overlay: hsl(var(--background-overlay-default));
+  --color-background-muted: hsl(var(--background-muted));
+  
+  --color-border-strong: hsl(var(--border-strong));
+  --color-border-default: hsl(var(--border-default));
+  --color-border-muted: hsl(var(--border-muted));
+
+  --color-foreground-default: hsl(var(--foreground-default));
+  --color-foreground-muted: hsl(var(--foreground-muted));
+  --color-foreground-light: hsl(var(--foreground-light));
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -46,13 +74,10 @@
   --radius-4xl: calc(var(--radius) + 16px);
   --color-brand: var(--brand);
   --color-brand-foreground: var(--brand-foreground);
-  --color-sidebar: var(--sidebar);
 }
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -82,12 +107,12 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --brand: oklch(0.45 0.2 140);
-  --brand-foreground: oklch(1 0 0);
+  --brand: oklch(0.8348 0.1302 160.91);
+  --brand-foreground: oklch(0.145 0 0);
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
+  --background: oklch(0.16 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);
@@ -118,7 +143,7 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-  --brand: oklch(0.6 0.18 140);
+  --brand: oklch(0.4365 0.104398 156.7556);
   --brand-foreground: oklch(1 0 0);
 }
 
@@ -131,6 +156,8 @@
   }
 }
 
-button {
-  cursor: pointer;
+body {
+  background: var(--background); 
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
 }
