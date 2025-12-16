@@ -34,7 +34,7 @@ const Header = ({ hideHeader, stickyHeader }: Props) => {
             size="xs"
             asChild
           >
-            <Link href="#">Sign in</Link>
+            <Link href="/login">Sign in</Link>
           </Button>
           <Button
             variant="primary"

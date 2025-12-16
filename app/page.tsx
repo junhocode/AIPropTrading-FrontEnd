@@ -1,3 +1,5 @@
+"use client";
+
 import Hero from "@/components/Hero/Hero";
 import DefaultLayout from "@/components/Layouts/Default";
 
