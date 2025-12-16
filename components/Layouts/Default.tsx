@@ -26,11 +26,11 @@ const DefaultLayout = (props: Props) => {
   } = props
 
   return (
-    <>
+    <div className='flex flex-col min-h-screen'>
       <Header hideHeader={hideHeader} stickyHeader={stickyHeader} />
-      <main className={cn('relative min-h-screen', className)}>{children}</main>
+      <main className={cn('relative flex-1', className)}>{children}</main>
       <Footer className={footerClassName} hideFooter={hideFooter} />
-    </>
+    </div>
   )
 }
 

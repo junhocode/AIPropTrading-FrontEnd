@@ -19,7 +19,7 @@ const Footer = (props: FooterProps) => {
       <h2 id="footerHeading" className="sr-only">
         Footer
       </h2>
-      <SectionContainer className="py-8">
+      <SectionContainer height="none" className="py-8">
         <div className="border-default flex justify-between border-t pt-8">
           <small className="small">&copy; placeHolder</small>
         </div>
