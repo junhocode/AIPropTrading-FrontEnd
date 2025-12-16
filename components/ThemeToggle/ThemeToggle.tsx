@@ -36,7 +36,7 @@ export const ThemeToggle = ({
         <button
           id="user-settings-dropdown"
           className={cn(
-            'flex items-center justify-center h-7 w-7 text-foreground-light',
+            'cursor-pointer flex items-center justify-center h-7 w-7 text-foreground-light',
             triggerClassName
           )}
         >
@@ -59,7 +59,7 @@ export const ThemeToggle = ({
             {themes
               .filter((x) => x.value === 'dark' || x.value === 'light' || x.value === 'system')
               .map((theme: Theme) => (
-                <DropdownMenuRadioItem key={theme.value} value={theme.value}>
+                <DropdownMenuRadioItem key={theme.value} value={theme.value} className='text-xs'>
                   {theme.name}
                 </DropdownMenuRadioItem>
               ))}
