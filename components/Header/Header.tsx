@@ -10,32 +10,29 @@ interface Props {
 }
 
 const Header = ({ hideHeader }: Props) => {
-  // const isLoggedIn = useIsLoggedIn()
-
   if (hideHeader) {
     return null;
   }
 
   return (
-    <div className="border-b">
+    <div className="border-b relative z-50 ">
       <div className="relative flex justify-between items-center h-16 mx-auto lg:container lg:px-16 xl:px-20 ">
         placeHolder
-        {/* {isLoggedIn ? (
-          <>
-            <Button className="hidden lg:block" asChild>
-              <Link href="/dashboard/projects">Dashboard</Link>
-            </Button>
-          </>
-        ) : ( */}
-        <div className="flex gap-2">
-          <Button variant="default" className="hidden lg:block" asChild>
+        <div className="flex gap-2 items-center">
+          <Button
+            variant="default"
+            className="hidden lg:flex items-center justify-center h-6 text-xs px-3"
+            asChild
+          >
             <Link href="#">Sign in</Link>
           </Button>
-          <Button className="hidden lg:block" asChild>
+          <Button
+            variant="primary"
+            className="hidden lg:flex items-center justify-center h-6 text-xs px-3"
+            asChild
+          >
             <Link href="#">Try demo</Link>
           </Button>
-
-          {/* )} */}
           <ThemeToggle />
         </div>
       </div>
